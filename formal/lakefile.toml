@@ -1,0 +1,6 @@
+name = "quantum-portal"
+version = "0.1.0"
+defaultTargets = ["QuantumPortal"]
+
+[[lean_lib]]
+name = "QuantumPortal"

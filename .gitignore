@@ -1,0 +1,11 @@
+# Rust build artifacts
+/target/
+sim/target/
+pool/target/
+
+# Lean 4 build artifacts
+formal/.lake/
+
+# OS / temporary files
+.DS_Store
+*.tmp

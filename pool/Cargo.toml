@@ -1,0 +1,15 @@
+[package]
+name = "qntmportal-pool"
+version = "0.1.0"
+edition = "2021"
+license = "BSD-2-Clause"
+description = "Reference trustless 2-round Quantum Portal Signing Pool server, client, and anti-spam admission layer"
+
+[dependencies]
+qntmportal-sim = { path = "../sim" }
+hex = "0.4"
+rand_chacha = "0.3.1"
+rand_core = "0.6.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11.3"
