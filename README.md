@@ -1,6 +1,8 @@
 # Quantum Portal (`qntmportalbtc`)
 
-A draft Bitcoin Improvement Proposal (**Quantum Portal**), Rust consensus simulator, reference 2-round Signing Pool implementation, and Lean 4 formal verification suite for **zero-confiscation, soft-fork post-quantum (PQ) Bitcoin UTXO migration**.
+**Non-Confiscatory Post-Quantum Bitcoin Migration via Signing Pools and Dual-Partition Isolation**
+
+A draft Bitcoin Improvement Proposal (**Quantum Portal: Non-Confiscatory PQ Migration**), Rust consensus simulator, reference 2-round Signing Pool implementation, and Lean 4 formal verification suite.
 
 **Author:** Peter Vessenes (`vessenes@gmail.com`)  
 **License:** BSD-2-Clause

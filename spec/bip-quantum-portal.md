@@ -1,7 +1,7 @@
 ```
   BIP: ?
   Layer: Consensus (soft fork)
-  Title: Quantum Portal: Post-Quantum UTXO Migration
+  Title: Quantum Portal: Non-Confiscatory PQ Migration
   Authors: Peter Vessenes <vessenes@gmail.com>
   Status: Draft
   Type: Specification
